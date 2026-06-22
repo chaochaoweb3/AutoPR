@@ -5,7 +5,7 @@
   	<a href="https://github.com/LightChen233/AutoPR">
       <img alt="version" src="https://img.shields.io/badge/version-v0.0.1-blue?color=FF8000?color=009922" />
     </a>
-    <a href="ttps://github.com/LightChen233/AutoPR">
+    <a href="https://github.com/LightChen233/AutoPR">
        <img alt="PRs-Welcome" src="https://img.shields.io/badge/PRs-Welcome-blue" />
   	</a>
    	<a href="https://github.com/LightChen233/AutoPR/stargazers">
@@ -43,7 +43,7 @@ We formalize **AutoPR (Automatic Promotion)**, a new task to automatically trans
 -----
 
 ## 🔥 2. News
-- **[2025-10-08]** Our 🔥🔥 **PRAgent** 🔥🔥 and 🔥🔥 **PRBench** 🔥🔥 benchmark is released! You can download the dataset from here.
+- **[2025-10-08]** Our 🔥🔥 **PRAgent** 🔥🔥 and 🔥🔥 **PRBench** 🔥🔥 benchmark is released! You can download the dataset from [Hugging Face](https://huggingface.co/datasets/yzweak/PRBench).
 
 
 -----
@@ -122,8 +122,8 @@ You also need to download the [DocLayout-YOLO](https://huggingface.co/juliozhao/
 After generation, use the evaluation script to assess the quality of the posts in your output directory.
 
 ```bash
-chmod +x scripts/run_eval.sh
-./scripts/run_eval.sh
+chmod +x script/run_eval.sh
+./script/run_eval.sh
 ```
 
 ### 5.3 Step 3: Calculate and View Metrics
@@ -131,8 +131,8 @@ chmod +x scripts/run_eval.sh
 Finally, run the calculation script to aggregate the raw evaluation data into a formatted results table.
 
 ```bash
-chmod +x scripts/calc_results.sh
-./scripts/calc_results.sh
+chmod +x script/calc_results.sh
+./script/calc_results.sh
 ```
 
 ## 🕹️ 6. PRAgent Generation
@@ -166,11 +166,11 @@ First, prepare your input directory. The script automatically determines the tar
     └── paper.pdf
 ```
 
-If you have run ``download_and_reconstruct.py``, you can use the ``papers`` folder as input
+If you have run ``download_and_reconstruct_prbench.py``, you can use the ``papers`` folder as input
 
 Next, configure and run the generation script.
 ```bash
-chmod +x scripts/run_pragent.sh
+chmod +x script/run_generation.sh
 ./script/run_generation.sh
 ```
 
